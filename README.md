@@ -1,7 +1,7 @@
 # 📡 RF Antenna Fault Detection System
 
 An AI-powered web application for detecting and classifying RF antenna faults using Machine Learning. The system predicts antenna faults from RF parameters through both manual input and CSV batch prediction, providing confidence scores, top predictions, and maintenance recommendations.
-
+### [Demo Video Link](https://drive.google.com/file/d/1Y76hRqbcGaM2d2Tde0UruYJajUR8yoc3/view?usp=drive_link)
 ---
 
 ## 🚀 Project Overview
